@@ -1,5 +1,5 @@
 name: borno_code_assessment
-description: "A new Flutter project."
+description: "Borno Learn - an offline-first Flutter LMS app for students on unstable internet."
 publish_to: 'none'
 
 version: 1.0.0+1
@@ -12,12 +12,23 @@ dependencies:
     sdk: flutter
 
   cupertino_icons: ^1.0.8
+  provider: ^6.1.6
+  dio: ^5.12.0
+  drift: ^2.36.0
+  drift_flutter: ^0.3.1
+  flutter_secure_storage: ^11.2.0
+  connectivity_plus: ^7.3.2
+  web_socket_channel: ^3.0.3
+  uuid: ^4.7.0
+  intl: ^0.20.3
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
 
   flutter_lints: ^6.0.0
+  build_runner: ^2.17.2
+  drift_dev: ^2.36.0
 
 flutter:
 
