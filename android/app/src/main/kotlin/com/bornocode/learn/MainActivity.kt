@@ -1,4 +1,4 @@
-package com.example.borno_code_assessment
+package com.bornocode.learn
 
 import io.flutter.embedding.android.FlutterActivity
 
